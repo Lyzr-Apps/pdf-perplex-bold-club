@@ -1,0 +1,43 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "695fba8d5e0239738a8362a5",
+  "agent_purpose": "knowledge_search",
+  "description": "Schema for Knowledge Search Agent responses with comprehensive answers, inline citations, source references, and conversation context tracking",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "is_actual_tested": false,
+  "test_timestamp": null,
+  "test_message_used": "Hello, provide a sample response",
+  "raw_test_response": "Hello! As an expert research assistant, I'm ready to help you find information from your PDF documents. When you ask a specific question, I'll:\n\n1. Perform a semantic search across your knowledge base\n2. Retrieve the most relevant passages\n3. Synthesize a comprehensive answer\n4. Include citations from the sources\n\nFor example, if you asked \"What are the key findings of a recent study?\", I might respond like this:\n\n\"The research reveals several critical insights into the topic. Experts found that X significantly correlates with Y [Source 1]. Moreover, the study demonstrated a novel approach showing Z's unexpected impact [Source 2].\n\nSources:\n[Source 1] Research_Report.pdf, Page 15\n[Source 2] Scientific_Journal.pdf, Page 23\"\n\nI'm prepared to provide detailed, well-structured answers backed by precise citations from your document collection. What specific information would you like me to help you find today?",
+  "test_error": "Response not valid JSON: Expecting value: line 1 column 1 (char 0)"
+}
